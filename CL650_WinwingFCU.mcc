@@ -57,7 +57,7 @@
         <modifiers>
           <comparison active="True" value="0" operand="&gt;=" ifValue="$" elseValue="0" />
         </modifiers>
-        <display type="Display Module" serial="Autopilot/ SN-EEE-B1A" trigger="normal" ledAddress="SPD_HDG_DSP" ledConnector="1" ledModuleSize="8" ledPadding="False" ledPaddingChar="0" ledDigits="0,1,2" />
+        <display type="Display Module" serial="Autopilot/ SN-EEE-B1A" trigger="normal" ledAddress="SPD_HDG_DSP" ledConnector="1" ledModuleSize="8" ledPadding="True" ledPaddingChar="0" ledDigits="0,1,2" />
         <preconditions>
           <precondition type="config" active="true" ref="69c9ca26-3fe6-4d16-8f19-a27e870a4881" operand="!=" value="1" logic="and" />
         </preconditions>
@@ -282,7 +282,7 @@
       <description>V/S UP</description>
       <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.2.0, Culture=neutral, PublicKeyToken=null" serial="Autopilot/ SN-EEE-B1A" name="VS_KNB" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
         <encoder>
-          <onLeft type="XplaneInputAction" inputType="Command" path="CL650/FCP/vs_pitch_up" expression="100" />
+          <onLeft type="XplaneInputAction" inputType="Command" path="CL650/FCP/vs_pitch_down" expression="100" />
           <onLeftFast />
           <onRight type="XplaneInputAction" inputType="Command" path="CL650/FCP/vs_pitch_up" expression="" />
           <onRightFast />
